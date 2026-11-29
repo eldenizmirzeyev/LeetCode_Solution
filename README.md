@@ -6,17 +6,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 29 | 29 | 0 | 0 |
+| 30 | 30 | 0 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 3 days | 5 days | 17 |
+| 4 days | 5 days | 18 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-30 | 1 |
 | 2026-11-02 | 1 |
 | 2026-11-03 | 2 |
 | 2026-11-06 | 1 |
@@ -30,17 +29,18 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | 2026-11-26 | 3 |
 | 2026-11-27 | 3 |
 | 2026-11-28 | 1 |
+| 2026-11-29 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 19 | 66% |
-| String | 8 | 28% |
-| Hash Table | 7 | 24% |
-| Math | 7 | 24% |
+| Array | 20 | 67% |
+| Math | 8 | 27% |
+| String | 8 | 27% |
+| Hash Table | 7 | 23% |
 | Simulation | 5 | 17% |
-| Counting | 4 | 14% |
+| Counting | 4 | 13% |
 | Sorting | 3 | 10% |
 | Two Pointers | 3 | 10% |
 | Matrix | 2 | 7% |
@@ -50,13 +50,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 19 |
+| [Array](Topics/array/) | 20 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Counting](Topics/counting/) | 4 |
 | [Design](Topics/design/) | 1 |
+| [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
+| [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Hash Table](Topics/hash-table/) | 8 |
-| [Math](Topics/math/) | 8 |
+| [Math](Topics/math/) | 9 |
 | [Matrix](Topics/matrix/) | 2 |
+| [Number Theory](Topics/number-theory/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
 | [Simulation](Topics/simulation/) | 5 |
 | [Sorting](Topics/sorting/) | 3 |
