@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-29T10:34:57.802Z",
+  "updatedAt": "2026-12-01T12:10:13.661Z",
   "problems": [
     {
       "frontendId": "1",
@@ -404,6 +404,26 @@
           "path": "2114-maximum-number-of-words-found-in-sentences/2114-maximum-number-of-words-found-in-sentences.cpp",
           "sha": "b42a50bb34c7e9ec549772260cf7889df060ffb9",
           "lastSyncedAt": "2026-11-27T17:38:02.913Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2574",
+      "title": "Left and Right Sum Differences",
+      "slug": "left-and-right-sum-differences",
+      "problemName": "2574-left-and-right-sum-differences",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/left-and-right-sum-differences/",
+      "folderPath": "2574-left-and-right-sum-differences/",
+      "readmePath": "2574-left-and-right-sum-differences/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2574-left-and-right-sum-differences.cpp",
+          "path": "2574-left-and-right-sum-differences/2574-left-and-right-sum-differences.cpp",
+          "sha": "041c37c8f21385274b7662332e36de01626b8d32",
+          "lastSyncedAt": "2026-12-01T12:10:13.661Z"
         }
       ]
     }
