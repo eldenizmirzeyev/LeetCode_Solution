@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-29T10:37:04.808Z",
+  "updatedAt": "2026-12-02T18:58:27.512Z",
   "problems": [
     {
       "frontendId": "202",
@@ -104,6 +104,26 @@
           "path": "1812-determine-color-of-a-chessboard-square/1812-determine-color-of-a-chessboard-square.cpp",
           "sha": "edd0371399bd418034d594c5423231051a0a484c",
           "lastSyncedAt": "2026-11-27T17:38:23.773Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1822",
+      "title": "Sign of the Product of an Array",
+      "slug": "sign-of-the-product-of-an-array",
+      "problemName": "1822-sign-of-the-product-of-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sign-of-the-product-of-an-array/",
+      "folderPath": "1822-sign-of-the-product-of-an-array/",
+      "readmePath": "1822-sign-of-the-product-of-an-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1822-sign-of-the-product-of-an-array.cpp",
+          "path": "1822-sign-of-the-product-of-an-array/1822-sign-of-the-product-of-an-array.cpp",
+          "sha": "6fcb48e4d0b078a04f95294a0a30159b104e3fdb",
+          "lastSyncedAt": "2026-12-02T18:58:27.512Z"
         }
       ]
     },
