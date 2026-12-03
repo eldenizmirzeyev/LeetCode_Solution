@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-03T15:53:49.326Z",
+  "updatedAt": "2026-12-03T16:07:06.670Z",
   "problems": [
     {
       "frontendId": "202",
@@ -204,6 +204,26 @@
           "path": "2235-add-two-integers/2235-add-two-integers.cpp",
           "sha": "2efbdeb8821d8bfcbc23a686b108b4c706a9a16b",
           "lastSyncedAt": "2026-11-29T10:37:04.808Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2413",
+      "title": "Smallest Even Multiple",
+      "slug": "smallest-even-multiple",
+      "problemName": "2413-smallest-even-multiple",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-even-multiple/",
+      "folderPath": "2413-smallest-even-multiple/",
+      "readmePath": "2413-smallest-even-multiple/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2413-smallest-even-multiple.cpp",
+          "path": "2413-smallest-even-multiple/2413-smallest-even-multiple.cpp",
+          "sha": "ac29690c241fb3ef878a66ad2c3a72cd8de61aa8",
+          "lastSyncedAt": "2026-12-03T16:07:06.670Z"
         }
       ]
     },
