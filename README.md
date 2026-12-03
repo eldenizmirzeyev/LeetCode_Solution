@@ -6,7 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 34 | 34 | 0 | 0 |
+| 35 | 35 | 0 | 0 |
 
 ## Activity
 
@@ -29,22 +29,22 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | 2026-11-29 | 2 |
 | 2026-12-01 | 1 |
 | 2026-12-02 | 1 |
-| 2026-12-03 | 1 |
+| 2026-12-03 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 23 | 68% |
-| Math | 11 | 32% |
-| String | 8 | 24% |
-| Hash Table | 7 | 21% |
-| Simulation | 5 | 15% |
-| Counting | 4 | 12% |
+| Array | 23 | 66% |
+| Math | 12 | 34% |
+| String | 8 | 23% |
+| Hash Table | 7 | 20% |
+| Simulation | 5 | 14% |
+| Counting | 4 | 11% |
 | Sorting | 3 | 9% |
 | Two Pointers | 3 | 9% |
 | Matrix | 2 | 6% |
-| Prefix Sum | 2 | 6% |
+| Number Theory | 2 | 6% |
 
 ## Topics
 
@@ -57,9 +57,9 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Hash Table](Topics/hash-table/) | 8 |
-| [Math](Topics/math/) | 13 |
+| [Math](Topics/math/) | 14 |
 | [Matrix](Topics/matrix/) | 2 |
-| [Number Theory](Topics/number-theory/) | 1 |
+| [Number Theory](Topics/number-theory/) | 2 |
 | [Prefix Sum](Topics/prefix-sum/) | 2 |
 | [Simulation](Topics/simulation/) | 5 |
 | [Sorting](Topics/sorting/) | 3 |
