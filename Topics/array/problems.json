@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-02T18:58:27.512Z",
+  "updatedAt": "2026-12-03T15:53:49.326Z",
   "problems": [
     {
       "frontendId": "1",
@@ -124,6 +124,26 @@
           "path": "0905-sort-array-by-parity/0905-sort-array-by-parity.cpp",
           "sha": "d3e7b1ed90ab0e00a0f7c2e817ba2f5d11ca3b1d",
           "lastSyncedAt": "2026-11-27T17:39:12.855Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1295",
+      "title": "Find Numbers with Even Number of Digits",
+      "slug": "find-numbers-with-even-number-of-digits",
+      "problemName": "1295-find-numbers-with-even-number-of-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-numbers-with-even-number-of-digits/",
+      "folderPath": "1295-find-numbers-with-even-number-of-digits/",
+      "readmePath": "1295-find-numbers-with-even-number-of-digits/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1295-find-numbers-with-even-number-of-digits.cpp",
+          "path": "1295-find-numbers-with-even-number-of-digits/1295-find-numbers-with-even-number-of-digits.cpp",
+          "sha": "c833d56da3a4115c31d30f01d8f323e2a768abc7",
+          "lastSyncedAt": "2026-12-03T15:53:49.326Z"
         }
       ]
     },
