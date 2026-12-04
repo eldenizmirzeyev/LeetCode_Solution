@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-27T17:54:18.280Z",
+  "updatedAt": "2026-12-04T17:32:01.763Z",
   "problems": [
+    {
+      "frontendId": "171",
+      "title": "Excel Sheet Column Number",
+      "slug": "excel-sheet-column-number",
+      "problemName": "0171-excel-sheet-column-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/excel-sheet-column-number/",
+      "folderPath": "0171-excel-sheet-column-number/",
+      "readmePath": "0171-excel-sheet-column-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0171-excel-sheet-column-number.cpp",
+          "path": "0171-excel-sheet-column-number/0171-excel-sheet-column-number.cpp",
+          "sha": "4a3a4ab2362d3600d1d5001079e32702ce628d74",
+          "lastSyncedAt": "2026-12-04T17:32:01.763Z"
+        }
+      ]
+    },
     {
       "frontendId": "242",
       "title": "Valid Anagram",
