@@ -6,17 +6,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 37 | 37 | 0 | 0 |
+| 38 | 38 | 0 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 4 days | 5 days | 22 |
+| 1 days | 5 days | 23 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-12 | 1 |
 | 2026-11-13 | 3 |
 | 2026-11-14 | 1 |
 | 2026-11-15 | 1 |
@@ -30,20 +29,21 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | 2026-12-02 | 1 |
 | 2026-12-03 | 2 |
 | 2026-12-04 | 2 |
+| 2026-12-06 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 23 | 62% |
-| Math | 14 | 38% |
-| String | 9 | 24% |
-| Hash Table | 7 | 19% |
+| Array | 23 | 61% |
+| Math | 14 | 37% |
+| String | 10 | 26% |
+| Hash Table | 7 | 18% |
 | Simulation | 6 | 16% |
 | Counting | 4 | 11% |
+| Two Pointers | 4 | 11% |
 | Number Theory | 3 | 8% |
 | Sorting | 3 | 8% |
-| Two Pointers | 3 | 8% |
 | Matrix | 2 | 5% |
 
 ## Topics
@@ -63,6 +63,6 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [Prefix Sum](Topics/prefix-sum/) | 2 |
 | [Simulation](Topics/simulation/) | 6 |
 | [Sorting](Topics/sorting/) | 3 |
-| [String](Topics/string/) | 9 |
-| [Two Pointers](Topics/two-pointers/) | 3 |
+| [String](Topics/string/) | 10 |
+| [Two Pointers](Topics/two-pointers/) | 4 |
 <!---LeetHub Summary End-->
